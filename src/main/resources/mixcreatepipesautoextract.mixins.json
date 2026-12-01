@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "net.uozzi.mixcpipes.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MIAutoExtractPumpMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
