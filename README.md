@@ -1,0 +1,1 @@
+Usually, when extracting fluids from Modern Industrialization machines using Create pipes a pump is required. This small addon mod automatically applies pressure to standard pipes, simulating a Create pump, if the machine has "auto-eject fluid" enabled.
